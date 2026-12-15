@@ -1,0 +1,40 @@
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Local data, secrets and generated media — NEVER commit
+app/data/
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
+.secret.key
+.env
+.env.*
+*.pem
+*.key
+
+# Local mobile access (temporary tunnel URL + QR)
+ACCESO-MOVIL.txt
+acceso-movil-qr.png
+tunnel.log
+
+# Dependencies and builds
+app/frontend/node_modules/
+app/frontend/dist/
+app/frontend/bundle-list.txt
+
+# Python caches and logs
+__pycache__/
+*.pyc
+*.log
+*.tmp
+
+# Backups and personal probes
+*.bak
+*.bak-*
+app/backend/_probe_live.py
+smoke_backend.log
+
+# Archives
+*.zip

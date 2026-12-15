@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#F6F1E8" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="LibroIA" />
+    <meta name="description" content="Escribe tu libro a partir de tus ideas, una conversación a la vez." />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/icon-192.png" />
+    <!-- Tipografías: Fraunces (editorial), Inter (interfaz), Source Serif 4 (lectura),
+         Manrope (redonda) y Space Grotesk (técnica). Con display=swap el texto
+         aparece de inmediato con la fuente del sistema mientras llegan. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Inter:wght@400;500;600;700;800&family=Manrope:wght@400;500;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet" />
+    <title>LibroIA · Tu libro, desde tus ideas</title>
+    <script>
+      // Pinta el fondo y el esquema antes de que React monte: evita el flash
+      // blanco al abrir la PWA con un skin oscuro guardado.
+      (function () {
+        try {
+          var skin = localStorage.getItem('libroia-skin') || 'gta'
+          var theme = localStorage.getItem('libroia-theme') || (['gta', 'noche', 'aurora', 'midnight', 'forest'].indexOf(skin) >= 0 ? 'dark' : 'light')
+          var bg = { editorial: '#F6F1E8', duo: '#F7FFF2', gta: '#0E0B16', sober: '#F4F7FB', noche: '#171310', atelier: '#F3EEE7', cool: '#F7FFF2', aurora: '#070B14', midnight: '#0A0A0F', sand: '#FBF7F0', forest: '#0B120E', candy: '#FFF5FB', paper: '#F7F6F2' }
+          document.documentElement.dataset.theme = theme
+          var skinBg = bg[skin] || '#F6F1E8'
+          document.documentElement.style.background = skinBg
+          var tc = document.querySelector('meta[name="theme-color"]')
+          if (tc) tc.setAttribute('content', skinBg)
+          var style = JSON.parse(localStorage.getItem('libroia-style') || '{}')
+          if (style.scale) document.documentElement.style.setProperty('--font-scale', style.scale)
+        } catch (e) { /* sin almacenamiento */ }
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
