@@ -37,9 +37,7 @@ You talk. LibroIA interviews you one question at a time, builds the book structu
 
 ## Screenshots
 
-| Home: resume exactly where you left off | Interview: talk, the book builds itself |
-|---|---|
-| <img src="docs/screenshots/mobile-home.png" alt="LibroIA home with resume card and project types" width="100%"> | <img src="docs/screenshots/mobile-interview.png" alt="LibroIA voice interview with Clara, follow-up questions and microphone composer" width="100%"> |
+
 
 | First-run guide in 3 steps | Settings: 13 skins with live previews |
 |---|---|
