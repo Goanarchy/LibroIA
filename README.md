@@ -6,15 +6,16 @@
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
 ![Platform](https://img.shields.io/badge/platform-Android%20%7C%20iOS%20PWA-555555)
 
+<p align="center">
+  <img src="docs/screenshots/mobile-home.png" alt="LibroIA home screen: resume your book and start a new project" width="270">&nbsp;&nbsp;&nbsp;
+  <img src="docs/screenshots/mobile-interview.png" alt="LibroIA voice interview with Clara and live chapter progress" width="270">
+</p>
+
 An **audio-first conversational interview** that turns your spoken memories, criteria, and ideas into a professional manuscript — ready to export as PDF, print-ready PDF, and EPUB for Amazon KDP.
 
 You talk. LibroIA interviews you one question at a time, builds the book structure in the background, drafts your chapters, designs a cover, and prepares publish-ready files. Your computer stays in control: the manuscript, audio, and API keys live locally in `app/data/`, excluded from this repository.
 
 > LibroIA **does not publish to KDP**. It prepares the files (interior PDF, KDP interior PDF, print cover PDF, EPUB, and cover art). You upload them yourself and declare AI assistance where required.
-
-<p align="center">
-  <img src="docs/screenshots/mobile-home.png" alt="LibroIA home screen on mobile: resume your book and start a new project" width="360">
-</p>
 
 ## Contents
 
